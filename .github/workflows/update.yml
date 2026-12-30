@@ -39,6 +39,15 @@ jobs:
         run: |
           echo "RSS_FEED_URL status: $(curl -s -o /dev/null -w '%{http_code}' "${{ secrets.RSS_FEED_URL }}")"
           curl -s "${{ secrets.RSS_FEED_URL }}" | grep -o '<pubDate>[^<]*' | sort | tail -3
+
+
+         
+      - name: Diagnose feeds sorted
+        run: |
+          for U in "${{ secrets.RSS_FEED_URL }}" "${{ secrets.RSS_FEED_URL_2 }}"; do
+          echo "--- feed ---"
+          curl -s "$U" | grep -o '<pubDate>[^<]*' | sed 's/<pubDate>//' | while read -r d; do date -d "$d" +%s; done | sort -n | tail -3 | while read -r t; do date -d "@$t" -u +"%Y-%m-%d %H:%M UTC"; done
+          done
           
           
       - name: Update README
