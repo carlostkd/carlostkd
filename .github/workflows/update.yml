@@ -33,6 +33,13 @@ jobs:
           curl -s "${{ secrets.RSS_FEED_URL_2 }}" | grep -o '<pubDate>[^<]*' | sort | tail -3
 
 
+
+      
+      - name: Diagnose feed 1
+        run: |
+          echo "RSS_FEED_URL status: $(curl -s -o /dev/null -w '%{http_code}' "${{ secrets.RSS_FEED_URL }}")"
+          curl -s "${{ secrets.RSS_FEED_URL }}" | grep -o '<pubDate>[^<]*' | sort | tail -3
+          
           
       - name: Update README
         run: |
