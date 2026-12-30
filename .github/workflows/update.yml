@@ -26,6 +26,14 @@ jobs:
           python3 generate_feed.py "${{ secrets.RSS_FEED_URL }}" "${{ secrets.RSS_FEED_URL_2 }}" 5 > feed.md
           sha256sum feed.md | awk '{print $1}' > feed.hash
 
+      
+      - name: Diagnose feed
+        run: |
+          echo "RSS_FEED_URL_2 status: $(curl -s -o /dev/null -w '%{http_code}' "${{ secrets.RSS_FEED_URL_2 }}")"
+          curl -s "${{ secrets.RSS_FEED_URL_2 }}" | grep -o '<pubDate>[^<]*' | sort | tail -3
+
+
+          
       - name: Update README
         run: |
           TODAY=$(date -u +"%b %d, %Y")
