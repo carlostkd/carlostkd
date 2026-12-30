@@ -33,16 +33,16 @@ Checkout the last Post From the blog:
 ![HackTheBox](https://www.hackthebox.com/badge/image/235579)
 
 
-<!-- FEED_HASH: 6907a3c56467736e8b6026d65934574d88742d63ea484aabf7b9e618286a6f9e -->
+<!-- FEED_HASH: 669cec74895fae996d24ed8bda6ac3846456da4c552d1e8dc8b3a0d9cde45e4d -->
 Last update: Dec 30, 2026
 
 
 <!-- FEED_START -->
+- [Grand Theft Open City](https://stdnote.com/blog/admin/grand-theft-open-city) (*Dec 30, 2026*)
 - [Lumo Api](https://stdnote.com/blog/admin/lumo-api) (*Oct 03, 2026*)
 - [OpenCode Session Manager](https://stdnote.com/blog/admin/opencode-session-manager) (*Oct 03, 2026*)
 - [Post-Quantum K4li-Chat](https://stdnote.com/blog/admin/post-quantum-k4li-chat) (*Oct 03, 2026*)
 - [Version 18 is live](https://stdnote.com/blog/admin/version-18-is-live) (*Sep 29, 2026*)
-- [Version  .16](https://stdnote.com/blog/admin/version-16) (*Sep 27, 2026*)
 <!-- FEED_END -->
 
 
